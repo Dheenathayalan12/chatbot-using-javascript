@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIBot</title>
+  <!-- css file link -->
+  <link rel="stylesheet" href="./styles.css">
+  <!-- font awesome for refresh icon -->
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>AI Chat</h1>
+        <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+    <section id="home" class="hero">
+    <h2>Your Responsible AI Companion</h2>
+    <p>Chat with an AI that values transparency, privacy, and ethical use. Designed to empower, not exploit.</p>
+    <button id="init">START CHAT</button>
+  </section>
+
+  <!-- Chatbot Widget -->
+<div id="test" style="position: fixed; top: 4rem; right: 3rem; display: none;">
+  <div class="child" id="chatbot">
+    <div class="header">
+      <div class="h-child">
+        <img src="/chatbot.jpeg" alt="avatar" id="avatar" width="50px">
+        <div>
+          <span class="name">Chatbot</span><br>
+          <span style="color:lawngreen">online</span>
+        </div>
+      </div>
+      <div>
+        <!-- Refresh Button -->
+        <button class="refBtn"><i class="fa fa-refresh" onclick="initChat()"></i></button>
+        <!-- Close Button -->
+        <button class="closeBtn" onclick="closeChat()"><i class="fa fa-times"></i></button>
+      </div>
+    </div>
+    <div id="chat-box">
+      <!-- Messages will appear here -->
+    </div>
+  </div>
+        <div class="footer">
+                <span>developed by @Dheenaa</span>
+         </div>
+  </div>
+</div>
+
+  <!-- Features Section -->
+  <section id="about" class="features">
+    <div class="feature-card">
+      <h3>🤝 Transparent</h3>
+      <p>Clear communication about what the chatbot can and cannot do.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🔒 Privacy First</h3>
+      <p>Your conversations are handled responsibly with respect for your data.</p>
+    </div>
+    <div class="feature-card">
+      <h3>⚖️ Ethical AI</h3>
+      <p>Designed to avoid harmful, biased, or unsafe interactions.</p>
+    </div>
+  </section>
+
+  <!-- Commitment Section -->
+    <section id="contact" class="commitment">
+    <h3>Our Commitment</h3>
+    <p>We believe AI should empower, not exploit. This chatbot follows responsible AI principles: fairness, accountability, transparency, and safety.</p>
+     <h3>Contact Us</h3>
+  <p>
+    <i class="fa fa-envelope" style="color:#D44638; font-size:20px; margin-right:8px;"></i>
+    <a href="mailto:dheenathayalan12122001@gmail.com">dheenathayalan12122001@gmail.com</a>
+  </p>
+</section>
+
+  <!-- Footer -->
+   
+  <footer>
+    <p>© 2025 AIBot. All rights reserved.</p>
+    <div>
+      <a href="#">Privacy Policy</a>
+      <a href="mailto:dheenathayalan12122001@gmail.com">Contact</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="/index.js"></script>
+</body>
+</html>
+
+
